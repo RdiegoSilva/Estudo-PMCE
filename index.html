@@ -1,120 +1,217 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estudo PMCE 2025</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon"> <!-- Ícone da página -->
-
-    <link rel="stylesheet" href="css/style.css"> <!-- Link para o CSS -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"> <!-- Font Awesome -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudo PMCE 2025</title>
+<meta name="description" content="Plano de estudos para o concurso de Soldado da Polícia Militar do Ceará.">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="header">
-    <div class="container">
-        <h1>Estudo PMCE 2025</h1>
-        <p>Prepare-se para o concurso da Polícia Militar do Ceará</p>
-        <div class="date-time" id="dateTime">
-            <i class="fas fa-calendar-day"></i> <span id="date"></span> | <i class="fas fa-clock"></i> <span id="time"></span>
-        </div>
-    </div>
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="#inicio"><i class="fa-solid fa-shield-halved"></i> Estudo PMCE</a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#semana">Semana</a>
+      <a href="#materias">Matérias</a>
+      <a href="#provas">Provas</a>
+      <a href="#gerador">Gerador</a>
+      <a href="#bizu">Bizu</a>
+    </nav>
+  </div>
 </header>
 
-<main class="container">
+<main>
+  <!-- HERO: estudo de hoje -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="hero__sub">Soldado PMCE · Edital 2025</p>
+        <h1 id="dayTitle">Hoje</h1>
+        <a class="btn btn--gold hero__cta" href="#gerador"><i class="fa-solid fa-file-pdf"></i> Gerar prova em PDF</a>
+      </div>
 
-<div id="studySchedule">
-    <h2>Matérias para Estudar Hoje</h2>
-    <p><strong>Manhã:</strong> <span id="morningStudy">Carregando...</span></p>
-    <p><strong>Tarde:</strong> <span id="afternoonStudy">Carregando...</span></p>
-</div>
-
-    <div class="cards">
-        <!-- Card do Cronograma -->
-        <div class="card">
-            <h2><i class="fas fa-calendar-check"></i> Cronograma de Estudos</h2>
-            <p>Aqui está o cronograma de estudos para ajudá-lo a se preparar para o concurso da PMCE.</p>
-            <ul>
-               <li><a href="cronograma/Cronograma.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Cronograma</a></li>
-            </ul>
+      <div class="today" aria-live="polite">
+        <div class="slot">
+          <span class="slot__when"><i class="fa-solid fa-sun"></i> Manhã</span>
+          <strong id="morningStudy">Carregando...</strong>
         </div>
-
-        <!-- Card das Matérias -->
-        <div class="card">
-            <h2><i class="fas fa-book-open"></i> Matérias de Estudo</h2>
-            <ul>
-                <li><a href="materiais/ATUALIDADES.pdf" target="_blank"><i class="fas fa-newspaper"></i> Atualidades</a></li>
-                <li><a href="materiais/HISTÓRIA DO CEARÁ.pdf" target="_blank"><i class="fas fa-map-marked-alt"></i> História do Ceará</a></li>
-                <li><a href="materiais/NOÇÕES DE ADMINISTRAÇÃO PÚBLICA.pdf" target="_blank"><i class="fas fa-chalkboard-teacher"></i> Noções de Administração Pública</a></li>
-                <li><a href="materiais/NOÇÕES DE CRIMINOLOGIA.pdf" target="_blank"><i class="fas fa-gavel"></i> Noções de Criminologia</a></li>
-                <li><a href="materiais/NOÇÕES DE DIREITO CONSTITUCIONAL.pdf" target="_blank"><i class="fas fa-balance-scale"></i> Noções de Direito Constitucional</a></li>
-                <li><a href="materiais/NOÇÕES DE DIREITO PENAL MILITAR.pdf" target="_blank"><i class="fas fa-shield-alt"></i> Noções de Direito Penal Militar</a></li>
-                <li><a href="materiais/NOÇÕES DE DIREITO PENAL E PROCESSUAL PENAL.pdf" target="_blank"><i class="fas fa-gavel"></i> Noções de Direito Penal</a></li>
-                <li><a href="materiais/NOÇÕES DE DIREITOS HUMANOS.pdf" target="_blank"><i class="fas fa-hand-holding-heart"></i> Noções de Direitos Humanos</a></li>
-                <li><a href="materiais/LÍNGUA PORTUGUESA.pdf" target="_blank"><i class="fas fa-book"></i> Português</a></li>
-                <li><a href="materiais/RACIOCÍNIO LÓGICO.pdf" target="_blank"><i class="fas fa-calculator"></i> Raciocínio Lógico</a></li>
-               <li><a href="materiais/SEGURANÇA PÚBLICA.pdf" target="_blank"><i class="fas fa-shield-alt"></i> Segurança Pública</a></li>
-            </ul>
+        <div class="slot">
+          <span class="slot__when"><i class="fa-solid fa-cloud-sun"></i> Tarde</span>
+          <strong id="afternoonStudy">Carregando...</strong>
         </div>
-
-        <!-- Card do Simulado -->
-        <div class="card">
-            <h2><i class="fas fa-clipboard-list"></i> Simulado</h2>
-            <p>Baixe o simulado para testar seus conhecimentos e avaliar seu progresso nos estudos.</p>
-            <ul>
-               <li><a href="simulados/Simulado.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Simulado PDF 2024</a></li>
-               <li><a href="simulados/pm-ce-soldado-caderno-a.pdf" target="_blank"><i class="fas fa-file-pdf"></i> SOLDADO PMCE</a></li>            </ul>
+        <div class="slot slot--night">
+          <span class="slot__when"><i class="fa-solid fa-moon"></i> Noite</span>
+          <strong id="nightStudy">Carregando...</strong>
         </div>
-
-        <!-- Card Bizu -->
-        <div class="card">
-            <h2><i class="fas fa-lightbulb"></i> Bizu</h2>
-            <p>Confira essas dicas e tarefas para otimizar sua preparação!</p>
-            <ul>
-                <li>Estude todos os dias, sem procrastinar.</li>
-                <li>Faça simulados para testar seus conhecimentos.</li>
-                <li>Não se esqueça de cuidar da saúde: alimentação e exercícios físicos são fundamentais!</li>
-                <li>Organize seu tempo.</li>
-                <li>Faça revisões constantes.</li>
-                <li>Não deixe para estudar na última hora!</li>
-                <li>A preparação contínua é fundamental para o sucesso.</li>
-            </ul>
-        </div>
-
-        <!-- Card Edital -->
-        <div class="card">
-            <h2><i class="fas fa-file-alt"></i> Edital e  Verticalizado 2025</h2>
-            <p>Acesse o edital completo do concurso da PMCE.</p>
-            <ul>
-               <li><a href="editais/EDITAL PMCE-2025.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Edital (2025)</a></li>
-                <li><a href="editais/PM CE - EDITAL VERTICALIZADO (2025).pdf" target="_blank"><i class="fas fa-file-pdf"></i>EDITAL VERTICALIZADO (2025)</a></li>              
-            </ul>
-        </div>
-
-        <!-- Card YouTube e ChatGPT -->
-        <div class="card">
-            <h2><i class="fab fa-youtube"></i> YouTube e ChatGPT e DeepSeek</h2>
-            <p>Confira vídeos educativos no YouTube e interaja com o ChatGPT/DeepSeek para aprender mais!</p>
-            <ul>
-            <li><a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i>Canal Educativo no YouTube</a></li>
-            <li><a href="https://chatgpt.com" target="_blank"><i class="fas fa-robot"></i>Acesse o ChatGPT</a></li> 
-            <li><a href="https://chat.deepseek.com" target="_blank"><i class="fas fa-robot"></i>Acesse o DeepSeek</a></li> 
-            </ul>
-        </div>
+      </div>
     </div>
+  </section>
+
+  <!-- SEMANA -->
+  <section class="wrap section" id="semana">
+    <div class="section__head">
+      <h2>Sua semana</h2>
+      <p>Toque em um dia para ver o que está no cronograma.</p>
+    </div>
+    <div class="week" id="week" role="tablist"></div>
+    <a class="btn btn--ghost" href="cronograma/Cronograma.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Abrir cronograma completo</a>
+  </section>
+
+  <!-- MATÉRIAS -->
+  <section class="wrap section" id="materias">
+    <div class="section__head">
+      <h2>Matérias de estudo</h2>
+      <p>Marque o que você já estudou. O progresso fica salvo neste navegador.</p>
+    </div>
+
+    <div class="progress">
+      <div class="progress__bar"><span id="progressFill"></span></div>
+      <p id="progressText">0 de 11 matérias estudadas</p>
+    </div>
+
+    <div class="groups">
+      <div class="group">
+        <h3>Conhecimentos básicos</h3>
+        <ul class="list">
+          <li><input type="checkbox" id="m1" data-k="port"><label for="m1"></label><a href="materiais/LÍNGUA PORTUGUESA.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-book"></i> Língua Portuguesa</a></li>
+          <li><input type="checkbox" id="m2" data-k="rl"><label for="m2"></label><a href="materiais/RACIOCÍNIO LÓGICO.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-calculator"></i> Raciocínio Lógico</a></li>
+          <li><input type="checkbox" id="m3" data-k="atual"><label for="m3"></label><a href="materiais/ATUALIDADES.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-newspaper"></i> Atualidades</a></li>
+          <li><input type="checkbox" id="m4" data-k="hce"><label for="m4"></label><a href="materiais/HISTÓRIA DO CEARÁ.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> História do Ceará</a></li>
+          <li><input type="checkbox" id="m5" data-k="adm"><label for="m5"></label><a href="materiais/NOÇÕES DE ADMINISTRAÇÃO PÚBLICA.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-landmark"></i> Administração Pública</a></li>
+        </ul>
+      </div>
+
+      <div class="group">
+        <h3>Conhecimentos específicos</h3>
+        <ul class="list">
+          <li><input type="checkbox" id="m6" data-k="dc"><label for="m6"></label><a href="materiais/NOÇÕES DE DIREITO CONSTITUCIONAL.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-scale-balanced"></i> Direito Constitucional</a></li>
+          <li><input type="checkbox" id="m7" data-k="dh"><label for="m7"></label><a href="materiais/NOÇÕES DE DIREITOS HUMANOS.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-hand-holding-heart"></i> Direitos Humanos</a></li>
+          <li><input type="checkbox" id="m8" data-k="dpm"><label for="m8"></label><a href="materiais/NOÇÕES DE DIREITO PENAL MILITAR.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-shield"></i> Direito Penal Militar</a></li>
+          <li><input type="checkbox" id="m9" data-k="dp"><label for="m9"></label><a href="materiais/NOÇÕES DE DIREITO PENAL E PROCESSUAL PENAL.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-gavel"></i> Direito Penal e Processual Penal</a></li>
+          <li><input type="checkbox" id="m10" data-k="crim"><label for="m10"></label><a href="materiais/NOÇÕES DE CRIMINOLOGIA.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-magnifying-glass"></i> Criminologia</a></li>
+          <li><input type="checkbox" id="m11" data-k="sp"><label for="m11"></label><a href="materiais/SEGURANÇA PÚBLICA.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-user-shield"></i> Segurança Pública</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVAS E EDITAL -->
+  <section class="wrap section" id="provas">
+    <div class="section__head">
+      <h2>Provas e edital</h2>
+      <p>Treine com provas anteriores e consulte o que cai no concurso.</p>
+    </div>
+    <div class="docs">
+      <a class="doc" href="simulados/pm-ce-soldado-caderno-a.pdf" target="_blank" rel="noopener">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <span><strong>Prova Soldado PMCE</strong><small>Caderno A · IDECAN · 100 questões</small></span>
+      </a>
+      <a class="doc" href="simulados/Simulado.pdf" target="_blank" rel="noopener">
+        <i class="fa-solid fa-pen-to-square"></i>
+        <span><strong>Simulado pós-edital</strong><small>Estratégia Concursos · 100 questões</small></span>
+      </a>
+      <a class="doc" href="editais/EDITAL PMCE-2025.pdf" target="_blank" rel="noopener">
+        <i class="fa-solid fa-file-lines"></i>
+        <span><strong>Edital 2025</strong><small>Documento oficial do concurso</small></span>
+      </a>
+      <a class="doc" href="editais/PM CE - EDITAL VERTICALIZADO (2025).pdf" target="_blank" rel="noopener">
+        <i class="fa-solid fa-list-check"></i>
+        <span><strong>Edital verticalizado</strong><small>Tópicos para acompanhar seus estudos</small></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- GERADOR DE PROVAS -->
+  <section class="wrap section" id="gerador">
+    <div class="section__head">
+      <h2>Gerador de provas</h2>
+      <p>Cole as questões, escolha as opções e baixe um PDF organizado por matéria, com folha de respostas.</p>
+    </div>
+
+    <div class="gen">
+      <div class="gen__main">
+        <label class="field" for="genText">Texto das questões</label>
+        <textarea id="genText" rows="14" spellcheck="false" placeholder="LÍNGUA PORTUGUESA&#10;1. Enunciado da questão...&#10;A) alternativa&#10;B) alternativa&#10;C) alternativa&#10;D) alternativa&#10;E) alternativa&#10;&#10;DIREITO CONSTITUCIONAL&#10;2. Próxima questão..."></textarea>
+        <p class="gen__stats" id="genStats" aria-live="polite">Nenhuma questão detectada ainda.</p>
+        <details class="gen__help">
+          <summary>Como formatar o texto</summary>
+          <ul>
+            <li>Escreva o nome da matéria numa linha sozinha (ex.: <b>DIREITO PENAL MILITAR</b>) ou comece a linha com <b>#</b> para criar um título livre.</li>
+            <li>Numere as questões: <b>1.</b>, <b>2)</b> ou <b>03 -</b>.</li>
+            <li>Alternativas: <b>A)</b>, <b>B)</b>, <b>(C)</b> ou <b>D.</b>, uma por linha.</li>
+            <li>Um texto de apoio, deixado antes de uma questão com linha em branco, aparece em um quadro cinza.</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="gen__side">
+        <label class="field" for="genTitle">Título da prova</label>
+        <input id="genTitle" type="text" value="Simulado PMCE - Soldado">
+
+        <label class="field" for="genSub">Subtítulo</label>
+        <input id="genSub" type="text" value="Polícia Militar do Ceará">
+
+        <label class="field" for="genDefault">Matéria padrão (se o texto não tiver títulos)</label>
+        <select id="genDefault">
+          <option value="">Questões gerais</option>
+          <option>LÍNGUA PORTUGUESA</option><option>RACIOCÍNIO LÓGICO</option><option>ATUALIDADES</option>
+          <option>HISTÓRIA DO CEARÁ</option><option>ADMINISTRAÇÃO PÚBLICA</option><option>DIREITO CONSTITUCIONAL</option>
+          <option>DIREITOS HUMANOS</option><option>DIREITO PENAL MILITAR</option><option>DIREITO PENAL E PROCESSUAL PENAL</option>
+          <option>CRIMINOLOGIA</option><option>SEGURANÇA PÚBLICA</option>
+        </select>
+
+        <label class="check"><input type="checkbox" id="genRenum" checked> Renumerar questões em sequência</label>
+        <label class="check"><input type="checkbox" id="genSheet" checked> Incluir folha de respostas</label>
+
+        <div class="gen__actions">
+          <button type="button" class="btn btn--gold" id="genBtn"><i class="fa-solid fa-file-arrow-down"></i> Gerar PDF</button>
+          <button type="button" class="btn btn--ghost" id="genSample">Usar exemplo</button>
+          <button type="button" class="btn btn--ghost" id="genClear">Limpar</button>
+        </div>
+        <p class="gen__msg" id="genMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIZU + FERRAMENTAS -->
+  <section class="wrap section split" id="bizu">
+    <div>
+      <div class="section__head"><h2>Bizu</h2></div>
+      <ul class="tips">
+        <li>Estude todos os dias, sem procrastinar.</li>
+        <li>Faça simulados para testar o que aprendeu.</li>
+        <li>Revise com frequência, não deixe para a última hora.</li>
+        <li>Organize seu tempo e siga o cronograma.</li>
+        <li>Cuide da saúde: durma bem, alimente-se e se exercite.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="section__head"><h2>Apoio</h2></div>
+      <div class="tools">
+        <a class="btn" href="https://www.youtube.com" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> YouTube</a>
+        <a class="btn" href="https://chatgpt.com" target="_blank" rel="noopener"><i class="fa-solid fa-robot"></i> ChatGPT</a>
+        <a class="btn" href="https://chat.deepseek.com" target="_blank" rel="noopener"><i class="fa-solid fa-robot"></i> DeepSeek</a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<!-- Rodapé -->
 <footer class="footer">
-    <p>&copy; 2025 Estudo PMCE | Desenvolvido Por Diego Reis.</p>
-    <p><a href="https://www.instagram.com/heydiegr" target="_blank">@heydiegr</a></p>
+  <div class="wrap">
+    <p>© 2025 Estudo PMCE · Desenvolvido por Diego Reis</p>
+    <a href="https://www.instagram.com/heydiegr" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @heydiegr</a>
+  </div>
 </footer>
 
-<script src="js/script.js"></script> <!-- Link para o JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/gerador.js"></script>
 </body>
 </html>
